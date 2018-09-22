@@ -8,7 +8,8 @@ And fungi in practice can't be seen even with a microscope.
 Use Google images to identify the disease type.
 
 We have a set of sprays against most of diseases.
-Don't mix sprays as this can damage the plant.
+Do not apply different sprays during the same month as this can damage the plant.
+See instructions on the bottle for details.
 
 Apply the spray every week over a course of 2-3 weeks.
 If you use it just once, disease may come back soon.
