@@ -1,6 +1,6 @@
 If plant doesnt look nice, most likely it's due to infestation (over/underwatering is very rare in a hydroponic system).
 
-First, you have to deremine which kind if disease that is.
+First, you have to determine which kind if disease that is.
 It can be either fungi or insects.
 
 Note that insects can be tricky to spot, some can hardly be seen without a microscope.
