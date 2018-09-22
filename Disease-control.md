@@ -13,3 +13,21 @@ See instructions on the bottle for details.
 
 Apply the spray every week over a course of 2-3 weeks.
 If you use it just once, disease may come back soon.
+
+### List of treated diseases
+
+- Spathiphyllum
+
+    Small white bugs (unidentified).
+
+- Dieffenbachia
+
+    Thrips.
+
+- Hedera (Ivy)
+
+    Spider mites.
+
+- Peperomia angulata
+
+    White mesh-like structure growing on leaves, few mm high (most likely fungi).
