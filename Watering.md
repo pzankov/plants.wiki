@@ -17,7 +17,7 @@ Plants will consume a stale solution from the bottom of the pot.
 
 - wait until water level drops to MIN
 - take the [black 5 L canister](https://github.com/CyberhavenInc/plants/wiki/img/bottle_5l.jpg)
-- add 20 mL (4 caps) of nutrients ([green Seramis bottle](https://github.com/CyberhavenInc/plants/wiki/img/nutrients.jpg)) into the canister
+- add 20 mL of [Seramis nutrients](https://github.com/CyberhavenInc/plants/wiki/img/nutrients.jpg) into the canister; Seramis bottle has a transparent 5 mL cap inside it
 - fill the canister with 4 L of tap water (do not fill it full to prevent spills)
 - add solution to the pot until water level rises to MAX
 
