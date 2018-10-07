@@ -1,22 +1,22 @@
 ### Floor
 
-- [Spathiphyllum](/img/spathiphyllum.jpg)
-- [Dieffenbachia](../img/dieffenbachia.jpg)
-- [Ficus benjamina](../img/ficus_benjamina.jpg)
-- [Chlorophytum comosum (Spider plant)](../img/chlorophytum_comosum.jpg)
-- [Calathea roseopicta](../img/calathea_roseopicta.jpg)
-- [Calathea whitestar](../img/calathea_whitestar.jpg)
-- [Aglaonema silver bay](../img/aglaonema_silver_bay.jpg)
-- [Ficus elastica](../img/ficus_elastica.jpg) (x2)
+- [Spathiphyllum](https://github.com/CyberhavenInc/plants/wiki/img/spathiphyllum.jpg)
+- [Dieffenbachia](https://github.com/CyberhavenInc/plants/wiki/img/dieffenbachia.jpg)
+- [Ficus benjamina](https://github.com/CyberhavenInc/plants/wiki/img/ficus_benjamina.jpg)
+- [Chlorophytum comosum (Spider plant)](https://github.com/CyberhavenInc/plants/wiki/img/chlorophytum_comosum.jpg)
+- [Calathea roseopicta](https://github.com/CyberhavenInc/plants/wiki/img/calathea_roseopicta.jpg)
+- [Calathea whitestar](https://github.com/CyberhavenInc/plants/wiki/img/calathea_whitestar.jpg)
+- [Aglaonema silver bay](https://github.com/CyberhavenInc/plants/wiki/img/aglaonema_silver_bay.jpg)
+- [Ficus elastica](https://github.com/CyberhavenInc/plants/wiki/img/ficus_elastica.jpg) (x2)
 
 ### Wall
 
-- [Hedera (Ivy)](../img/hedera.jpg)
-- [Peperomia angulata](../img/peperomia_angulata.jpg)
-- [Aeschynanthus (Lipstick plant)](../img/aeschynanthus.jpg)
-- [Tradescantia](../img/tradescantia.jpg)
+- [Hedera (Ivy)](https://github.com/CyberhavenInc/plants/wiki/img/hedera.jpg)
+- [Peperomia angulata](https://github.com/CyberhavenInc/plants/wiki/img/peperomia_angulata.jpg)
+- [Aeschynanthus (Lipstick plant)](https://github.com/CyberhavenInc/plants/wiki/img/aeschynanthus.jpg)
+- [Tradescantia](https://github.com/CyberhavenInc/plants/wiki/img/tradescantia.jpg)
 
 ### Table
 
-- [Alocasia amazonica (Elephant ear plant)](../img/alocasia_amazonica.jpg) (x2)
-- [Saintpaulia (African violet)](../img/saintpaulia.jpg) (x3)
+- [Alocasia amazonica (Elephant ear plant)](https://github.com/CyberhavenInc/plants/wiki/img/alocasia_amazonica.jpg) (x2)
+- [Saintpaulia (African violet)](https://github.com/CyberhavenInc/plants/wiki/img/saintpaulia.jpg) (x3)
