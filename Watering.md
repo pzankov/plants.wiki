@@ -4,7 +4,7 @@ All plants are growing in the hydroponic system.
 Instead of soil, each pot contains a neutral substrate (clay granules).
 Since the clay substrate has no nutrients, they must be added with water.
 
-Every pot has a water level indicator with MIN and MAX labels.
+Every pot has a [water level indicator](https://github.com/CyberhavenInc/plants/wiki/img/level.jpg) with MIN and MAX labels.
 Red stick inside the indicator floats on the water surface inside the pot.
 
 When watering, mix tap water and nutrients according to the instructions on the bottle.
@@ -16,10 +16,10 @@ Plants will consume a stale solution from the bottom of the pot.
 ### Practice
 
 - wait until water level drops to MIN
-- take the black 5 L canister
-- add 20 mL (4 caps) of nutrients (green Seramis bottle) into the canister
+- take the [black 5 L canister](https://github.com/CyberhavenInc/plants/wiki/img/bottle_5l.jpg)
+- add 20 mL (4 caps) of nutrients ([green Seramis bottle](https://github.com/CyberhavenInc/plants/wiki/img/nutrients.jpg)) into the canister
 - fill the canister with 4 L of tap water (do not fill it full to prevent spills)
 - add solution to the pot until water level rises to MAX
 
 Depending on the pot size, watering interval will be between 3 days and 3 weeks.
-Check small plants at least twice a weak to avoid killing them.
+Check small plants at least twice a weak.
