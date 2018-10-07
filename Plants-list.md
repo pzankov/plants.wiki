@@ -1,6 +1,6 @@
 ### Floor
 
-- [Spathiphyllum](../img/spathiphyllum.jpg)
+- [Spathiphyllum](/img/spathiphyllum.jpg)
 - [Dieffenbachia](../img/dieffenbachia.jpg)
 - [Ficus benjamina](../img/ficus_benjamina.jpg)
 - [Chlorophytum comosum (Spider plant)](../img/chlorophytum_comosum.jpg)
