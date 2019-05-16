@@ -12,7 +12,6 @@
 ### Wall
 
 - [Hedera (Ivy)](https://github.com/CyberhavenInc/plants/wiki/img/hedera.jpg)
-- [Peperomia angulata](https://github.com/CyberhavenInc/plants/wiki/img/peperomia_angulata.jpg)
 - [Nephrolepis exaltata (Fern)](https://github.com/CyberhavenInc/plants/wiki/img/nephrolepis_exaltata.jpg)
 - [Tradescantia](https://github.com/CyberhavenInc/plants/wiki/img/tradescantia.jpg)
 
