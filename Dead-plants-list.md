@@ -1,0 +1,9 @@
+- [Chlorophytum comosum (Spider plant)](https://github.com/CyberhavenInc/plants/wiki/img/dead/chlorophytum_comosum.jpg)
+  - Produces a long stem that can't support its own weight. Plant lies on the soil.
+  - Has shallow roots that do not hold the plant when it hangs outside of the pot.
+- [Aeschynanthus (Lipstick plant)](https://github.com/CyberhavenInc/plants/wiki/img/dead/aeschynanthus.jpg)
+  - Lost a lot of stems after replanting.
+  - Does not grow fast.
+- [Peperomia angulata](https://github.com/CyberhavenInc/plants/wiki/img/dead/peperomia_angulata.jpg)
+  - Sheds newly grown branches for no reason.
+  - Does not grow fast.
