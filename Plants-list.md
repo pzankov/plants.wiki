@@ -18,4 +18,4 @@
 ### Table
 
 - [Alocasia amazonica (Elephant ear plant)](https://github.com/CyberhavenInc/plants/wiki/img/alocasia_amazonica.jpg) (x2)
-- [Saintpaulia (African violet)](https://github.com/CyberhavenInc/plants/wiki/img/saintpaulia.jpg) (x3)
+- [Saintpaulia (African violet)](https://github.com/CyberhavenInc/plants/wiki/img/saintpaulia.jpg) (x6)
