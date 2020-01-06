@@ -7,6 +7,7 @@
 - [Calathea whitestar](https://github.com/CyberhavenInc/plants/wiki/img/calathea_whitestar.jpg)
 - [Calathea triostar](https://github.com/CyberhavenInc/plants/wiki/img/calathea_triostar.jpg)
 - [Aglaonema silver bay](https://github.com/CyberhavenInc/plants/wiki/img/aglaonema_silver_bay.jpg)
+- [Ficus lyrata](https://github.com/CyberhavenInc/plants/wiki/img/ficus_lyrata.jpg)
 - [Ficus elastica](https://github.com/CyberhavenInc/plants/wiki/img/ficus_elastica.jpg) (x2)
 
 ### Wall
