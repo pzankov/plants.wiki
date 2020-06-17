@@ -7,7 +7,7 @@ Note that insects can be tricky to spot, some can hardly be seen without a micro
 And fungi in practice can't be seen even with a microscope.
 Use Google images to identify the disease type.
 
-We have a [set of sprays](https://github.com/CyberhavenInc/plants/wiki/img/spray.jpg) against most of diseases.
+We have a [set of sprays](https://github.com/pzankov/plants/wiki/img/spray.jpg) against most of diseases.
 Do not apply different sprays during the same month as this can damage the plant.
 See instructions on the bottle for details.
 
