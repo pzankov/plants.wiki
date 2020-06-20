@@ -23,3 +23,8 @@ Plants will consume a stale solution from the bottom of the pot.
 
 Depending on the pot size, watering interval will be between 3 days and 3 weeks.
 Check small plants at least twice a weak.
+
+### Important
+
+Level water indicator can get stuck in the MAX position if you over water once.
+Gently tap on the red rod to bring it back into the working state.
