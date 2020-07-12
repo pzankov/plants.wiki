@@ -20,3 +20,4 @@
 
 - [Alocasia amazonica (Elephant ear plant)](https://github.com/pzankov/plants/wiki/img/alocasia_amazonica.jpg) (x2)
 - [Saintpaulia (African violet)](https://github.com/pzankov/plants/wiki/img/saintpaulia.jpg) (x4)
+- [Hypoestes](https://github.com/pzankov/plants/wiki/img/hypoestes.jpg) (x2)
